@@ -1,0 +1,45 @@
+{
+  "name": "exo-pet-pet",
+  "version": "3.2.0",
+  "description": "Genera un GIF animado de una mascota acariciando un avatar con opciones avanzadas de personalización",
+  "main": "index.js",
+  "directories": {
+    "example": "example"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "pet",
+    "petpet",
+    "gif",
+    "avatar",
+    "meme",
+    "discord",
+    "animated",
+    "generator",
+    "image"
+  ],
+  "author": "ABSTRACT",
+  "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tu-usuario/exo-pet-pet"
+  },
+  "bugs": {
+    "url": "https://github.com/tu-usuario/exo-pet-pet/issues"
+  },
+  "homepage": "https://github.com/tu-usuario/exo-pet-pet#readme",
+  "dependencies": {
+    "@napi-rs/canvas": "^0.1.86",
+    "gif-encoder-2": "^1.0.5",
+    "lodash": "^4.17.21"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "files": [
+    "index.js",
+    "img/"
+  ]
+}
